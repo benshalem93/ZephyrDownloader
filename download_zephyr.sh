@@ -1,6 +1,6 @@
 #!/bin/bash
 
-west init --mr v4.4.0 zephyrproject
+west init --mr v4.5.0 zephyrproject
 cd zephyrproject
 west update
 
